@@ -11,7 +11,7 @@
 // Kipler:
 //   ayri   liste + turkce/<Tablo>.tr.translation (locale "tr"); Danca yerinde kalır.
 //          Seçim: oyunun dil ayarı language="tr" (kurucu yazar, aşağıda). Oyunda geçti
-//          09.11.2026. Kalıcı yol bu (proje sahibi 09.11.2026 "A").
+//          09.11.2026. Kalıcı yol bu.
 //          Menüdeki dil satırı: turkce/DilAdi.tr.translation (aşağıda dilAdiPlani).
 //   da     listedeki Danca yolları yerine turkce/<Tablo>.da.translation (içi Türkçe);
 //          menüde "Dansk" seçilince Türkçe. Dil ayarına dokunulmaz.

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Türkçe kurulumunun girişi: kurucu exe (tools/kurucu/Kurucu.cs) kendini geçici klasöre açıp
+// Türkçe kurulumunun girişi: kurulum programı kendini geçici klasöre açıp
 // bunu içindeki node.exe ile çağırır (bilgisayarda Node kurulu olması gerekmez). Oyun klasörünü
 // kendisi bulur, sonra tools/override-kur.mjs'yi aynı node ile çalıştırır (kip ayri).
 // Exe tools/paket-yap.mjs ile üretilir ve orada uçtan uca sınanır.
@@ -254,13 +254,13 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
             console.log('Steam\'i açıp hesabınıza girin, sonra kurucuya yeniden çift tıklayın (ya da oyunu bir kez açıp kapatın).');
           } else {
             console.log('\nHATA: Türkçe kurulamadı. Oyun açıksa kapatıp yeniden deneyin.');
-            console.log(`Olmazsa yukarıdaki satırlarla birlikte bildirin: ${DEPO}/issues`);
+            console.log(`Olmazsa yukarıdaki satırlarla birlikte bildirin: https://discord.gg/pGhysmFGEE`);
           }
         } else {
           console.log('Türkçe kaldırılıyor...\n');
           cikis = calistir(['geri', path.join(o.dizin, OYUN_PCK)]);
           if (cikis === 0) console.log('\nTamam: Türkçe kaldırıldı. Oyun eski dilinde açılır.');
-          else console.log(`\nHATA: Türkçe tam kaldırılamadı. Oyun açıksa kapatıp yeniden deneyin. Olmazsa: ${DEPO}/issues`);
+          else console.log(`\nHATA: Türkçe tam kaldırılamadı. Oyun açıksa kapatıp yeniden deneyin. Olmazsa: https://discord.gg/pGhysmFGEE`);
         }
       }
     }
